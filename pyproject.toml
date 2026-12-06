@@ -1,0 +1,9 @@
+[project]
+name = "yubi-voice-agent-audit"
+version = "1.0.0"
+description = "Continuous invariant verification for autonomous voice agents (Yubi Campus Challenge, Problem 4)"
+requires-python = "==3.12.*"
+dependencies = []   # intentionally empty: standard library only, nothing to pin or drift
+
+[tool.setuptools.packages.find]
+where = ["src"]
