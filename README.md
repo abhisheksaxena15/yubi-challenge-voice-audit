@@ -4,6 +4,11 @@ A continuous audit framework that checks every call of an autonomous voice agent
 policy invariants, bounds what it might miss, alarms on behavioural regressions, and keeps a tamper-evident
 record. Standard library only: nothing to install, nothing to drift.
 
+
+## Working demo :
+![Working Demo](https://github.com/abhisheksaxena15/yubi-challenge-voice-audit/blob/ce38538de42b6b7f0ebfaafeffaf10c7220f6e71/assets/working_video.mp4)
+
+
 ## Run it (one command)
 
 ```bash
