@@ -12,9 +12,12 @@ make run
 
 which is exactly:
 
-```bash
-docker build -t yubi-voice-audit . && docker run --rm -v "$(pwd)/out:/app/out" yubi-voice-audit
+## Commands to run
 ```
+docker build -t yubi-voice-audit . && docker run --rm -v "$(pwd)/out:/app/out" yubi-voice-audit
+docker run --rm -p 8000:8000 yubi-voice-audit python -m voiceaudit --serve
+```
+Open `out/dashboard.html`; playground at http://localhost:8000.
 
 It finishes in about a minute on one core (a built-in 120 s time budget guarantees it stays inside the 3-minute limit
 even on a slow machine; the report states how many calls were audited). Then open **`out/dashboard.html`**.
@@ -64,10 +67,8 @@ AGENT: ...            CUSTOMER: ...            TOOL name | {"arg": 1} | result  
 
 ## Architecture
 
-```
-![System Architecture](assets/<EXACT_FILENAME>)
+![System Architecture](https://github.com/abhisheksaxena15/yubi-challenge-voice-audit/blob/e422ce06ee8175da6647bd07f443ca338a200ce0/Voice%20Call%20Security%20Detection%20Pipeline-2026-12-05-174427.png)
 
-```
 
 * **Evidence over verdicts:** every violation carries the index of the offending event.
 * **Checksums, not shapes:** Luhn and Verhoeff validation keeps reference numbers and PIN codes from being flagged.
