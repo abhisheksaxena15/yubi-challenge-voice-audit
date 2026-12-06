@@ -1,9 +1,9 @@
 # Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-**Candidate Name:** [Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** [Abhishek Saxena]
+**Institution & Roll Identifier:** [VIT | 23BCE10200]
+**GitHub Repository Link:** [https://github.com/abhisheksaxena15/yubi-challenge-voice-audit]
+**Target Commit Hash:** [e1ffcadca77280992d46378d0343c6a7cb6fc8c3]
 
 ## 1. Problem Definition
 People cannot review 100,000 voice-agent calls a day. The auditor must (a) decide per call, deterministically and with evidence, whether any of 13 safety/policy invariants broke, (b) bound what it might miss, (c) detect behavioural regressions, (d) keep a tamper-evident record, and (e) survive adversarial phrasing and obfuscation.
