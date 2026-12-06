@@ -65,12 +65,8 @@ AGENT: ...            CUSTOMER: ...            TOOL name | {"arg": 1} | result  
 ## Architecture
 
 ```
-simulator.py ──► call trace (no labels) ──► normalize.py ──► rules.py (13 invariants) ──► engine.py
-   │ hidden labels                          homoglyph / zero-width / leet /          first-violation witness
-   ▼                                        spaced letters / spoken digits                    │
-runner.py  (multiprocessing, 1000-call chunks, time budget) ◄────────────────────────────────┘
-   ▼
-report.py ── stats.py (Wilson, recall-adjusted bound, CUSUM) ── auditlog.py (SHA-256 block chain) ──► dashboard / md / json
+![System Architecture](assets/<EXACT_FILENAME>)
+
 ```
 
 * **Evidence over verdicts:** every violation carries the index of the offending event.
